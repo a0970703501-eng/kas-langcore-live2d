@@ -7,6 +7,8 @@
   },
   "width": 864,
   "height": 1152,
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
   "headPivot": [
     432,
     255

@@ -502,22 +502,22 @@
       ],
       "pivotRel": [
         0.5,
-        0.3684210526315789
+        0.3888888888888889
       ],
       "bounds": {
         "x": 398,
         "y": 240,
         "w": 68,
-        "h": 38
+        "h": 36
       },
       "offset": [
         398,
         240
       ],
       "width": 68,
-      "height": 38,
-      "meshCols": 10,
-      "meshRows": 10
+      "height": 36,
+      "meshCols": 8,
+      "meshRows": 6
     },
     {
       "id": "mouth_tongue",
@@ -536,22 +536,22 @@
       ],
       "pivotRel": [
         0.5,
-        0.14285714285714285
+        0.2
       ],
       "bounds": {
-        "x": 408,
-        "y": 250,
-        "w": 48,
-        "h": 28
+        "x": 410,
+        "y": 248,
+        "w": 44,
+        "h": 30
       },
       "offset": [
-        408,
-        250
+        410,
+        248
       ],
-      "width": 48,
-      "height": 28,
-      "meshCols": 8,
-      "meshRows": 8,
+      "width": 44,
+      "height": 30,
+      "meshCols": 6,
+      "meshRows": 4,
       "clipBy": "mouth_cavity"
     },
     {
@@ -571,20 +571,20 @@
       ],
       "pivotRel": [
         0.5,
-        0.4375
+        0.5833333333333334
       ],
       "bounds": {
-        "x": 400,
+        "x": 404,
         "y": 240,
-        "w": 64,
-        "h": 32
+        "w": 56,
+        "h": 24
       },
       "offset": [
-        400,
+        404,
         240
       ],
-      "width": 64,
-      "height": 32,
+      "width": 56,
+      "height": 24,
       "meshCols": 6,
       "meshRows": 2,
       "clipBy": "mouth_cavity"
@@ -606,20 +606,20 @@
       ],
       "pivotRel": [
         0.5,
-        0.2916666666666667
+        0.4
       ],
       "bounds": {
         "x": 396,
-        "y": 240,
+        "y": 238,
         "w": 72,
-        "h": 48
+        "h": 40
       },
       "offset": [
         396,
-        240
+        238
       ],
       "width": 72,
-      "height": 48,
+      "height": 40,
       "meshCols": 8,
       "meshRows": 6
     },
@@ -640,20 +640,20 @@
       ],
       "pivotRel": [
         0.5,
-        0.42857142857142855
+        0.4444444444444444
       ],
       "bounds": {
-        "x": 412,
-        "y": 242,
-        "w": 40,
-        "h": 28
+        "x": 410,
+        "y": 238,
+        "w": 44,
+        "h": 36
       },
       "offset": [
-        412,
-        242
+        410,
+        238
       ],
-      "width": 40,
-      "height": 28,
+      "width": 44,
+      "height": 36,
       "meshCols": 8,
       "meshRows": 4
     },
@@ -774,5 +774,15 @@
     "x": 0.8,
     "y": 0.6,
     "z": 0.5
+  },
+  "mouth": {
+    "hingeV": 0.25,
+    "openGain": 0.6,
+    "formGain": 0.7,
+    "roundGain": 0.8,
+    "pressGain": 1,
+    "shiftGain": 0.7,
+    "pxScale": 0.8,
+    "fallbackJawGain": 0.55
   }
 }

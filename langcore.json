@@ -1,1 +1,10 @@
-{"schema":1,"characters":[{"id":"kas","name":"Kas","pack":"characters/kas/pack.json"}]}
+{
+  "schema": 1,
+  "characters": [
+    {
+      "id": "kas",
+      "name": "卡斯",
+      "pack": "characters/kas/pack.json"
+    }
+  ]
+}

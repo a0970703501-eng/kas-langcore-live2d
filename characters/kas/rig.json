@@ -7,37 +7,62 @@
   },
   "width": 864,
   "height": 1152,
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
   "headPivot": [
     432,
-    255
+    248
   ],
   "neckPivot": [
     432,
-    315
+    312
   ],
   "eyeCenters": {
     "left": [
-      404,
+      470,
       187
     ],
     "right": [
-      459,
+      394,
       187
     ]
   },
   "eye_L_center": [
-    404,
+    470,
     187
   ],
   "eye_R_center": [
-    459,
+    394,
+    187
+  ],
+  "eyeLCenter": [
+    470,
+    187
+  ],
+  "eyeRCenter": [
+    394,
     187
   ],
   "mouthCenter": [
     432,
-    254
+    237
   ],
   "bust": false,
+  "headRange": {
+    "x": 0.8,
+    "y": 0.6,
+    "z": 0.5
+  },
+  "mouth": {
+    "hingeV": 0.22,
+    "openGain": 0.9,
+    "formGain": 0.7,
+    "roundGain": 0.8,
+    "pressGain": 1,
+    "shiftGain": 0.7,
+    "pxScale": 0.8,
+    "fallbackJawGain": 0.55
+  },
   "parts": [
     {
       "id": "back_hair",
@@ -48,30 +73,31 @@
       "z": 0,
       "pivot": [
         432,
-        205
+        190
       ],
       "pivotPx": [
         432,
-        205
+        190
       ],
       "pivotRel": [
         0.5,
-        0.379746835443038
+        0.4357142857142857
       ],
       "bounds": {
-        "x": 329,
-        "y": 145,
-        "w": 206,
-        "h": 158
+        "x": 351,
+        "y": 129,
+        "w": 162,
+        "h": 140
       },
       "offset": [
-        329,
-        145
+        351,
+        129
       ],
-      "width": 206,
-      "height": 158,
+      "width": 162,
+      "height": 140,
       "meshCols": 12,
-      "meshRows": 16
+      "meshRows": 12,
+      "role": "back_hair_warp"
     },
     {
       "id": "dragon_tail",
@@ -81,41 +107,116 @@
       "zIndex": 1,
       "z": 1,
       "pivot": [
-        570,
-        645
+        548,
+        600
       ],
       "pivotPx": [
-        570,
-        645
+        548,
+        600
       ],
       "pivotRel": [
-        0.4767676767676768,
-        0.20528455284552846
+        0.20307692307692307,
+        0.08471074380165289
       ],
       "bounds": {
-        "x": 334,
-        "y": 544,
-        "w": 495,
-        "h": 492
+        "x": 482,
+        "y": 559,
+        "w": 325,
+        "h": 484
       },
       "offset": [
-        334,
-        544
+        482,
+        559
       ],
-      "width": 495,
-      "height": 492,
+      "width": 325,
+      "height": 484,
       "meshCols": 16,
-      "meshRows": 32,
-      "role": "tail",
+      "meshRows": 28,
+      "role": "whale_tail",
+      "side": "L",
       "followBody": 0.9
     },
     {
-      "id": "body",
-      "name": "身體（軀幹＋腿）",
-      "src": "./parts/body.png",
+      "id": "arm_R",
+      "name": "角色右手臂",
+      "src": "./parts/arm_R.png",
       "group": "body",
       "zIndex": 2,
       "z": 2,
+      "pivot": [
+        292,
+        305
+      ],
+      "pivotPx": [
+        292,
+        305
+      ],
+      "pivotRel": [
+        0.7686832740213523,
+        0.0957683741648107
+      ],
+      "bounds": {
+        "x": 76,
+        "y": 262,
+        "w": 281,
+        "h": 449
+      },
+      "offset": [
+        76,
+        262
+      ],
+      "width": 281,
+      "height": 449,
+      "meshCols": 10,
+      "meshRows": 18,
+      "role": "arm_limb",
+      "side": "R",
+      "followBody": 0.65
+    },
+    {
+      "id": "arm_L",
+      "name": "角色左手臂",
+      "src": "./parts/arm_L.png",
+      "group": "body",
+      "zIndex": 3,
+      "z": 3,
+      "pivot": [
+        572,
+        305
+      ],
+      "pivotPx": [
+        572,
+        305
+      ],
+      "pivotRel": [
+        0.2277580071174377,
+        0.0957683741648107
+      ],
+      "bounds": {
+        "x": 508,
+        "y": 262,
+        "w": 281,
+        "h": 449
+      },
+      "offset": [
+        508,
+        262
+      ],
+      "width": 281,
+      "height": 449,
+      "meshCols": 10,
+      "meshRows": 18,
+      "role": "arm_limb",
+      "side": "L",
+      "followBody": 0.65
+    },
+    {
+      "id": "body",
+      "name": "身體",
+      "src": "./parts/body.png",
+      "group": "body",
+      "zIndex": 4,
+      "z": 4,
       "pivot": [
         432,
         600
@@ -125,365 +226,310 @@
         600
       ],
       "pivotRel": [
-        0.5,
-        0.43205574912891986
+        0.49855907780979825,
+        0.4280442804428044
       ],
       "bounds": {
-        "x": 230,
-        "y": 228,
-        "w": 404,
-        "h": 861
+        "x": 259,
+        "y": 252,
+        "w": 347,
+        "h": 813
       },
       "offset": [
-        230,
-        228
+        259,
+        252
       ],
-      "width": 404,
-      "height": 861,
+      "width": 347,
+      "height": 813,
       "meshCols": 16,
-      "meshRows": 36
+      "meshRows": 36,
+      "role": "body_inner"
     },
     {
       "id": "neck",
       "name": "脖子（含前方小黑角）",
       "src": "./parts/neck.png",
       "group": "body",
-      "zIndex": 3,
-      "z": 3,
-      "pivot": [
-        432,
-        300
-      ],
-      "pivotPx": [
-        432,
-        300
-      ],
-      "pivotRel": [
-        0.4954954954954955,
-        0.5757575757575758
-      ],
-      "bounds": {
-        "x": 322,
-        "y": 186,
-        "w": 222,
-        "h": 198
-      },
-      "offset": [
-        322,
-        186
-      ],
-      "width": 222,
-      "height": 198,
-      "meshCols": 16,
-      "meshRows": 36
-    },
-    {
-      "id": "arm_L",
-      "name": "畫面左手臂",
-      "src": "./parts/arm_L.png",
-      "group": "body",
-      "zIndex": 4,
-      "z": 4,
-      "pivot": [
-        320,
-        340
-      ],
-      "pivotPx": [
-        320,
-        340
-      ],
-      "pivotRel": [
-        0.7710144927536232,
-        0.16877637130801687
-      ],
-      "bounds": {
-        "x": 54,
-        "y": 260,
-        "w": 345,
-        "h": 474
-      },
-      "offset": [
-        54,
-        260
-      ],
-      "width": 345,
-      "height": 474,
-      "meshCols": 16,
-      "meshRows": 24,
-      "followBody": 0.65
-    },
-    {
-      "id": "arm_R",
-      "name": "畫面右手臂",
-      "src": "./parts/arm_R.png",
-      "group": "body",
       "zIndex": 5,
       "z": 5,
       "pivot": [
-        545,
-        340
+        432,
+        300
       ],
       "pivotPx": [
-        545,
-        340
+        432,
+        300
       ],
       "pivotRel": [
-        0.22740524781341107,
-        0.16877637130801687
+        0.4939759036144578,
+        0.7047619047619048
       ],
       "bounds": {
-        "x": 467,
-        "y": 260,
-        "w": 343,
-        "h": 474
+        "x": 350,
+        "y": 226,
+        "w": 166,
+        "h": 105
       },
       "offset": [
-        467,
-        260
+        350,
+        226
       ],
-      "width": 343,
-      "height": 474,
-      "meshCols": 16,
-      "meshRows": 24,
-      "followBody": 0.65
+      "width": 166,
+      "height": 105,
+      "meshCols": 12,
+      "meshRows": 12,
+      "role": "body_generic"
+    },
+    {
+      "id": "ear_R",
+      "name": "角色右耳",
+      "src": "./parts/ear_R.png",
+      "group": "head",
+      "zIndex": 6,
+      "z": 6,
+      "pivot": [
+        382,
+        160
+      ],
+      "pivotPx": [
+        382,
+        160
+      ],
+      "pivotRel": [
+        0.5084745762711864,
+        0.6759259259259259
+      ],
+      "bounds": {
+        "x": 352,
+        "y": 87,
+        "w": 59,
+        "h": 108
+      },
+      "offset": [
+        352,
+        87
+      ],
+      "width": 59,
+      "height": 108,
+      "meshCols": 6,
+      "meshRows": 8,
+      "role": "ear",
+      "side": "R"
+    },
+    {
+      "id": "ear_L",
+      "name": "角色左耳",
+      "src": "./parts/ear_L.png",
+      "group": "head",
+      "zIndex": 7,
+      "z": 7,
+      "pivot": [
+        482,
+        160
+      ],
+      "pivotPx": [
+        482,
+        160
+      ],
+      "pivotRel": [
+        0.4745762711864407,
+        0.6759259259259259
+      ],
+      "bounds": {
+        "x": 454,
+        "y": 87,
+        "w": 59,
+        "h": 108
+      },
+      "offset": [
+        454,
+        87
+      ],
+      "width": 59,
+      "height": 108,
+      "meshCols": 6,
+      "meshRows": 8,
+      "role": "ear",
+      "side": "L"
     },
     {
       "id": "face_base",
       "name": "臉",
       "src": "./parts/face_base.png",
       "group": "head",
-      "zIndex": 6,
-      "z": 6,
-      "pivot": [
-        432,
-        215
-      ],
-      "pivotPx": [
-        432,
-        215
-      ],
-      "pivotRel": [
-        0.494949494949495,
-        0.5083798882681564
-      ],
-      "bounds": {
-        "x": 334,
-        "y": 124,
-        "w": 198,
-        "h": 179
-      },
-      "offset": [
-        334,
-        124
-      ],
-      "width": 198,
-      "height": 179,
-      "meshCols": 12,
-      "meshRows": 16
-    },
-    {
-      "id": "ear_L",
-      "name": "畫面左耳",
-      "src": "./parts/ear_L.png",
-      "group": "head",
-      "zIndex": 7,
-      "z": 7,
-      "pivot": [
-        392,
-        150
-      ],
-      "pivotPx": [
-        392,
-        150
-      ],
-      "pivotRel": [
-        0.48,
-        0.55
-      ],
-      "bounds": {
-        "x": 332,
-        "y": 62,
-        "w": 125,
-        "h": 160
-      },
-      "offset": [
-        332,
-        62
-      ],
-      "width": 125,
-      "height": 160,
-      "meshCols": 12,
-      "meshRows": 16
-    },
-    {
-      "id": "ear_R",
-      "name": "畫面右耳",
-      "src": "./parts/ear_R.png",
-      "group": "head",
       "zIndex": 8,
       "z": 8,
       "pivot": [
-        472,
-        150
+        432,
+        215
       ],
       "pivotPx": [
-        472,
-        150
+        432,
+        215
       ],
       "pivotRel": [
-        0.512,
-        0.5555555555555556
+        0.4970414201183432,
+        0.5294117647058824
       ],
       "bounds": {
-        "x": 408,
-        "y": 60,
-        "w": 125,
-        "h": 162
+        "x": 348,
+        "y": 152,
+        "w": 169,
+        "h": 119
       },
       "offset": [
-        408,
-        60
+        348,
+        152
       ],
-      "width": 125,
-      "height": 162,
-      "meshCols": 12,
-      "meshRows": 16
+      "width": 169,
+      "height": 119,
+      "meshCols": 14,
+      "meshRows": 14,
+      "role": "face_base"
     },
     {
-      "id": "eye_L_sclera",
-      "name": "畫面左眼",
-      "src": "./parts/eye_L_sclera.png",
+      "id": "eye_R_sclera",
+      "name": "角色右眼",
+      "src": "./parts/eye_R_sclera.png",
       "group": "head",
       "zIndex": 9,
       "z": 9,
       "pivot": [
-        404,
+        394,
         187
       ],
       "pivotPx": [
-        404,
+        394,
         187
       ],
       "pivotRel": [
-        0.56,
+        0.4918032786885246,
         0.4878048780487805
       ],
       "bounds": {
-        "x": 376,
+        "x": 364,
         "y": 167,
-        "w": 50,
+        "w": 61,
         "h": 41
       },
       "offset": [
-        376,
+        364,
         167
       ],
-      "width": 50,
+      "width": 61,
       "height": 41,
-      "meshCols": 12,
-      "meshRows": 16
+      "meshCols": 8,
+      "meshRows": 4,
+      "role": "eye_sclera",
+      "side": "R"
     },
     {
-      "id": "eye_R_sclera",
-      "name": "畫面右眼",
-      "src": "./parts/eye_R_sclera.png",
+      "id": "eye_L_sclera",
+      "name": "角色左眼",
+      "src": "./parts/eye_L_sclera.png",
       "group": "head",
       "zIndex": 10,
       "z": 10,
       "pivot": [
-        459,
+        470,
         187
       ],
       "pivotPx": [
-        459,
+        470,
         187
       ],
       "pivotRel": [
-        0.42,
+        0.4918032786885246,
         0.4878048780487805
       ],
       "bounds": {
-        "x": 438,
+        "x": 440,
         "y": 167,
-        "w": 50,
+        "w": 61,
         "h": 41
       },
       "offset": [
-        438,
+        440,
         167
       ],
-      "width": 50,
+      "width": 61,
       "height": 41,
-      "meshCols": 12,
-      "meshRows": 16
+      "meshCols": 8,
+      "meshRows": 4,
+      "role": "eye_sclera",
+      "side": "L"
     },
     {
-      "id": "eye_L_closed",
-      "name": "閉眼L",
-      "src": "./parts/eye_L_closed.png",
+      "id": "eye_R_closed",
+      "name": "角色右閉眼",
+      "src": "./parts/eye_R_closed.png",
       "group": "head",
       "zIndex": 11,
       "z": 11,
       "pivot": [
-        404,
+        394,
         187
       ],
       "pivotPx": [
-        404,
+        394,
         187
       ],
       "pivotRel": [
-        0.5384615384615384,
-        0.48214285714285715
+        0.5,
+        0.4827586206896552
       ],
       "bounds": {
-        "x": 369,
-        "y": 160,
-        "w": 65,
-        "h": 56
+        "x": 360,
+        "y": 173,
+        "w": 68,
+        "h": 29
       },
       "offset": [
-        369,
-        160
+        360,
+        173
       ],
-      "width": 65,
-      "height": 56,
+      "width": 68,
+      "height": 29,
       "meshCols": 8,
-      "meshRows": 6
+      "meshRows": 4,
+      "role": "eye_closed",
+      "side": "R"
     },
     {
-      "id": "eye_R_closed",
-      "name": "閉眼R",
-      "src": "./parts/eye_R_closed.png",
+      "id": "eye_L_closed",
+      "name": "角色左閉眼",
+      "src": "./parts/eye_L_closed.png",
       "group": "head",
       "zIndex": 12,
       "z": 12,
       "pivot": [
-        459,
+        470,
         187
       ],
       "pivotPx": [
-        459,
+        470,
         187
       ],
       "pivotRel": [
-        0.4307692307692308,
-        0.48214285714285715
+        0.5,
+        0.4827586206896552
       ],
       "bounds": {
-        "x": 431,
-        "y": 160,
-        "w": 65,
-        "h": 56
+        "x": 436,
+        "y": 173,
+        "w": 68,
+        "h": 29
       },
       "offset": [
-        431,
-        160
+        436,
+        173
       ],
-      "width": 65,
-      "height": 56,
+      "width": 68,
+      "height": 29,
       "meshCols": 8,
-      "meshRows": 6
+      "meshRows": 4,
+      "role": "eye_closed",
+      "side": "L"
     },
     {
       "id": "mouth_cavity",
@@ -494,30 +540,31 @@
       "z": 13,
       "pivot": [
         432,
-        254
+        237
       ],
       "pivotPx": [
         432,
-        254
+        237
       ],
       "pivotRel": [
-        0.5,
-        0.3888888888888889
+        0.4946236559139785,
+        0.3181818181818182
       ],
       "bounds": {
-        "x": 398,
-        "y": 240,
-        "w": 68,
-        "h": 36
+        "x": 386,
+        "y": 223,
+        "w": 93,
+        "h": 44
       },
       "offset": [
-        398,
-        240
+        386,
+        223
       ],
-      "width": 68,
-      "height": 36,
+      "width": 93,
+      "height": 44,
       "meshCols": 8,
-      "meshRows": 6
+      "meshRows": 6,
+      "role": "mouth_cavity"
     },
     {
       "id": "mouth_tongue",
@@ -528,30 +575,31 @@
       "z": 14,
       "pivot": [
         432,
-        254
+        237
       ],
       "pivotPx": [
         432,
-        254
+        237
       ],
       "pivotRel": [
         0.5,
-        0.2
+        0.14285714285714285
       ],
       "bounds": {
-        "x": 410,
-        "y": 248,
-        "w": 44,
-        "h": 30
+        "x": 397,
+        "y": 231,
+        "w": 70,
+        "h": 42
       },
       "offset": [
-        410,
-        248
+        397,
+        231
       ],
-      "width": 44,
-      "height": 30,
+      "width": 70,
+      "height": 42,
       "meshCols": 6,
       "meshRows": 4,
+      "role": "mouth_tongue",
       "clipBy": "mouth_cavity"
     },
     {
@@ -563,30 +611,31 @@
       "z": 15,
       "pivot": [
         432,
-        254
+        237
       ],
       "pivotPx": [
         432,
-        254
+        237
       ],
       "pivotRel": [
         0.5,
-        0.5833333333333334
+        0.36363636363636365
       ],
       "bounds": {
-        "x": 404,
-        "y": 240,
-        "w": 56,
-        "h": 24
+        "x": 391,
+        "y": 225,
+        "w": 82,
+        "h": 33
       },
       "offset": [
-        404,
-        240
+        391,
+        225
       ],
-      "width": 56,
-      "height": 24,
+      "width": 82,
+      "height": 33,
       "meshCols": 6,
       "meshRows": 2,
+      "role": "mouth_teeth",
       "clipBy": "mouth_cavity"
     },
     {
@@ -598,30 +647,31 @@
       "z": 16,
       "pivot": [
         432,
-        254
+        237
       ],
       "pivotPx": [
         432,
-        254
+        237
       ],
       "pivotRel": [
         0.5,
-        0.4
+        0.32608695652173914
       ],
       "bounds": {
-        "x": 396,
-        "y": 238,
-        "w": 72,
-        "h": 40
+        "x": 384,
+        "y": 222,
+        "w": 96,
+        "h": 46
       },
       "offset": [
-        396,
-        238
+        384,
+        222
       ],
-      "width": 72,
-      "height": 40,
+      "width": 96,
+      "height": 46,
       "meshCols": 8,
-      "meshRows": 6
+      "meshRows": 6,
+      "role": "mouth_cavity"
     },
     {
       "id": "mouth_pout",
@@ -632,30 +682,31 @@
       "z": 17,
       "pivot": [
         432,
-        254
+        237
       ],
       "pivotPx": [
         432,
-        254
+        237
       ],
       "pivotRel": [
         0.5,
-        0.4444444444444444
+        0.5
       ],
       "bounds": {
-        "x": 410,
-        "y": 238,
-        "w": 44,
-        "h": 36
+        "x": 400,
+        "y": 211,
+        "w": 64,
+        "h": 52
       },
       "offset": [
-        410,
-        238
+        400,
+        211
       ],
-      "width": 44,
-      "height": 36,
+      "width": 64,
+      "height": 52,
       "meshCols": 8,
-      "meshRows": 4
+      "meshRows": 4,
+      "role": "mouth_pout"
     },
     {
       "id": "mouth_closed",
@@ -666,64 +717,66 @@
       "z": 18,
       "pivot": [
         432,
-        254
+        237
       ],
       "pivotPx": [
         432,
-        254
+        237
       ],
       "pivotRel": [
-        0.5,
-        0.4
+        0.4945054945054945,
+        0.5588235294117647
       ],
       "bounds": {
-        "x": 398,
-        "y": 242,
-        "w": 68,
-        "h": 30
+        "x": 387,
+        "y": 218,
+        "w": 91,
+        "h": 34
       },
       "offset": [
-        398,
-        242
+        387,
+        218
       ],
-      "width": 68,
-      "height": 30,
+      "width": 91,
+      "height": 34,
       "meshCols": 8,
-      "meshRows": 4
+      "meshRows": 4,
+      "role": "mouth_closed"
     },
     {
       "id": "nose",
-      "name": "鼻＋嘴",
+      "name": "鼻",
       "src": "./parts/nose.png",
       "group": "head",
       "zIndex": 19,
       "z": 19,
       "pivot": [
         432,
-        228
+        214
       ],
       "pivotPx": [
         432,
-        228
+        214
       ],
       "pivotRel": [
         0.5,
-        0.7142857142857143
+        0.46153846153846156
       ],
       "bounds": {
-        "x": 388,
-        "y": 193,
-        "w": 88,
-        "h": 49
+        "x": 408,
+        "y": 196,
+        "w": 48,
+        "h": 39
       },
       "offset": [
-        388,
-        193
+        408,
+        196
       ],
-      "width": 88,
-      "height": 49,
-      "meshCols": 12,
-      "meshRows": 16
+      "width": 48,
+      "height": 39,
+      "meshCols": 6,
+      "meshRows": 6,
+      "role": "nose"
     },
     {
       "id": "hair_bangs",
@@ -742,47 +795,23 @@
       ],
       "pivotRel": [
         0.5,
-        0.47333333333333333
+        0.5862068965517241
       ],
       "bounds": {
-        "x": 331,
-        "y": 79,
-        "w": 202,
-        "h": 150
+        "x": 357,
+        "y": 99,
+        "w": 150,
+        "h": 87
       },
       "offset": [
-        331,
-        79
+        357,
+        99
       ],
-      "width": 202,
-      "height": 150,
+      "width": 150,
+      "height": 87,
       "meshCols": 12,
-      "meshRows": 16
+      "meshRows": 10,
+      "role": "hair_bangs"
     }
-  ],
-  "canvasWidth": 864,
-  "canvasHeight": 1152,
-  "eyeLCenter": [
-    404,
-    187
-  ],
-  "eyeRCenter": [
-    459,
-    187
-  ],
-  "headRange": {
-    "x": 0.8,
-    "y": 0.6,
-    "z": 0.5
-  },
-  "mouth": {
-    "hingeV": 0.25,
-    "openGain": 0.6,
-    "formGain": 0.7,
-    "roundGain": 0.8,
-    "pressGain": 1,
-    "shiftGain": 0.7,
-    "pxScale": 0.8,
-    "fallbackJawGain": 0.55
-  }
+  ]
 }

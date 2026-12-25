@@ -81,16 +81,16 @@
       "zIndex": 1,
       "z": 1,
       "pivot": [
-        555,
-        600
+        558,
+        648
       ],
       "pivotPx": [
-        555,
-        600
+        558,
+        648
       ],
       "pivotRel": [
-        0.3341,
-        0.2027
+        0.3405,
+        0.2838
       ],
       "bounds": {
         "x": 400,
@@ -104,9 +104,16 @@
       ],
       "width": 464,
       "height": 592,
-      "meshCols": 12,
-      "meshRows": 16,
-      "role": "tail"
+      "meshCols": 24,
+      "meshRows": 36,
+      "role": "tail",
+      "physics": {
+        "rootFixed": true,
+        "stiffness": 0.35,
+        "damping": 0.82,
+        "tipDelay": 0.45,
+        "maxSwingDeg": 7
+      }
     },
     {
       "id": "body",

@@ -1,1 +1,25 @@
-{"id":"kas","assetBase":".","rig":"rig.json","avatar":"avatar.webp"}
+{
+  "schema": 1,
+  "id": "kas",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": "avatar.png",
+  "i18n": {
+    "zh-TW": {
+      "name": "卡斯"
+    },
+    "zh-CN": {
+      "name": "卡斯"
+    },
+    "en": {
+      "name": "Kas"
+    },
+    "ja": {
+      "name": "カス"
+    },
+    "ko": {
+      "name": "카스"
+    }
+  },
+  "accent": "#3d8f8a"
+}

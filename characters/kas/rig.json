@@ -9,6 +9,8 @@
   "height": 1152,
   "canvasWidth": 864,
   "canvasHeight": 1152,
+  "eyeLCenter": [404, 187],
+  "eyeRCenter": [459, 187],
   "headPivot": [
     432,
     255

@@ -65,12 +65,47 @@
   },
   "parts": [
     {
+      "id": "dragon_tail",
+      "name": "龍尾",
+      "src": "./parts/dragon_tail.png",
+      "group": "accessory",
+      "zIndex": 0,
+      "z": 0,
+      "pivot": [
+        522,
+        652
+      ],
+      "pivotPx": [
+        522,
+        652
+      ],
+      "pivotRel": [
+        0.06535947712418301,
+        0.022443890274314215
+      ],
+      "bounds": {
+        "x": 502,
+        "y": 643,
+        "w": 306,
+        "h": 401
+      },
+      "offset": [
+        502,
+        643
+      ],
+      "width": 306,
+      "height": 401,
+      "meshCols": 16,
+      "meshRows": 14,
+      "role": "tail"
+    },
+    {
       "id": "back_hair",
       "name": "後髮",
       "src": "./parts/back_hair.png",
-      "group": "head",
-      "zIndex": 0,
-      "z": 0,
+      "group": "hair",
+      "zIndex": 1,
+      "z": 1,
       "pivot": [
         432,
         190
@@ -84,57 +119,20 @@
         0.4336283185840708
       ],
       "bounds": {
-        "x": 352,
+        "x": 353,
         "y": 141,
-        "w": 160,
+        "w": 158,
         "h": 113
       },
       "offset": [
-        352,
+        353,
         141
       ],
-      "width": 160,
+      "width": 158,
       "height": 113,
-      "meshCols": 12,
-      "meshRows": 12,
+      "meshCols": 16,
+      "meshRows": 14,
       "role": "back_hair_warp"
-    },
-    {
-      "id": "dragon_tail",
-      "name": "龍尾",
-      "src": "./parts/dragon_tail.png",
-      "group": "body",
-      "zIndex": 1,
-      "z": 1,
-      "pivot": [
-        548,
-        628
-      ],
-      "pivotPx": [
-        548,
-        628
-      ],
-      "pivotRel": [
-        0.1152542372881356,
-        0.03248259860788863
-      ],
-      "bounds": {
-        "x": 514,
-        "y": 614,
-        "w": 295,
-        "h": 431
-      },
-      "offset": [
-        514,
-        614
-      ],
-      "width": 295,
-      "height": 431,
-      "meshCols": 20,
-      "meshRows": 36,
-      "role": "tail",
-      "side": "L",
-      "followBody": 0.35
     },
     {
       "id": "arm_R",
@@ -153,22 +151,22 @@
       ],
       "pivotRel": [
         0.8,
-        0.06880733944954129
+        0.06666666666666667
       ],
       "bounds": {
         "x": 76,
-        "y": 275,
+        "y": 276,
         "w": 270,
-        "h": 436
+        "h": 435
       },
       "offset": [
         76,
-        275
+        276
       ],
       "width": 270,
-      "height": 436,
-      "meshCols": 14,
-      "meshRows": 24,
+      "height": 435,
+      "meshCols": 10,
+      "meshRows": 14,
       "role": "arm_limb",
       "side": "R",
       "followBody": 0.65
@@ -190,22 +188,22 @@
       ],
       "pivotRel": [
         0.1962962962962963,
-        0.06666666666666667
+        0.06451612903225806
       ],
       "bounds": {
         "x": 519,
-        "y": 276,
+        "y": 277,
         "w": 270,
-        "h": 435
+        "h": 434
       },
       "offset": [
         519,
-        276
+        277
       ],
       "width": 270,
-      "height": 435,
-      "meshCols": 14,
-      "meshRows": 24,
+      "height": 434,
+      "meshCols": 10,
+      "meshRows": 14,
       "role": "arm_limb",
       "side": "L",
       "followBody": 0.65
@@ -261,23 +259,23 @@
         300
       ],
       "pivotRel": [
-        0.49411764705882355,
-        0.7184466019417476
+        0.4967741935483871,
+        0.7156862745098039
       ],
       "bounds": {
-        "x": 348,
-        "y": 226,
-        "w": 170,
-        "h": 103
+        "x": 355,
+        "y": 227,
+        "w": 155,
+        "h": 102
       },
       "offset": [
-        348,
-        226
+        355,
+        227
       ],
-      "width": 170,
-      "height": 103,
-      "meshCols": 16,
-      "meshRows": 16,
+      "width": 155,
+      "height": 102,
+      "meshCols": 14,
+      "meshRows": 14,
       "role": "body_generic"
     },
     {
@@ -297,20 +295,20 @@
       ],
       "pivotRel": [
         0.5,
-        0.6696428571428571
+        0.6727272727272727
       ],
       "bounds": {
-        "x": 353,
-        "y": 85,
-        "w": 58,
-        "h": 112
+        "x": 354,
+        "y": 86,
+        "w": 56,
+        "h": 110
       },
       "offset": [
-        353,
-        85
+        354,
+        86
       ],
-      "width": 58,
-      "height": 112,
+      "width": 56,
+      "height": 110,
       "meshCols": 6,
       "meshRows": 8,
       "role": "ear",
@@ -332,21 +330,21 @@
         160
       ],
       "pivotRel": [
-        0.5,
-        0.6666666666666666
+        0.4909090909090909,
+        0.6727272727272727
       ],
       "bounds": {
-        "x": 454,
+        "x": 455,
         "y": 86,
-        "w": 56,
-        "h": 111
+        "w": 55,
+        "h": 110
       },
       "offset": [
-        454,
+        455,
         86
       ],
-      "width": 56,
-      "height": 111,
+      "width": 55,
+      "height": 110,
       "meshCols": 6,
       "meshRows": 8,
       "role": "ear",
@@ -368,23 +366,23 @@
         215
       ],
       "pivotRel": [
-        0.49700598802395207,
+        0.5,
         0.5284552845528455
       ],
       "bounds": {
         "x": 349,
         "y": 150,
-        "w": 167,
+        "w": 166,
         "h": 123
       },
       "offset": [
         349,
         150
       ],
-      "width": 167,
+      "width": 166,
       "height": 123,
-      "meshCols": 16,
-      "meshRows": 16,
+      "meshCols": 14,
+      "meshRows": 14,
       "role": "face_base"
     },
     {

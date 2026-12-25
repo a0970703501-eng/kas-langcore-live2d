@@ -42,7 +42,7 @@
     {
       "id": "back_hair",
       "name": "後髮",
-      "src": "parts/back_hair.png",
+      "src": "./parts/back_hair.png",
       "group": "head",
       "zIndex": 0,
       "z": 0,
@@ -58,12 +58,12 @@
         0.5,
         0.2979
       ],
-      "bounds": [
-        349,
-        177,
-        515,
-        271
-      ],
+      "bounds": {
+        "x": 349,
+        "y": 177,
+        "width": 166,
+        "height": 94
+      },
       "offset": [
         349,
         177
@@ -76,7 +76,7 @@
     {
       "id": "tail",
       "name": "龍尾",
-      "src": "parts/tail.png",
+      "src": "./parts/tail.png",
       "group": "tail",
       "zIndex": 1,
       "z": 1,
@@ -92,12 +92,12 @@
         0.1589,
         0.113
       ],
-      "bounds": [
-        507,
-        547,
-        809,
-        1016
-      ],
+      "bounds": {
+        "x": 507,
+        "y": 547,
+        "width": 302,
+        "height": 469
+      },
       "offset": [
         507,
         547
@@ -111,7 +111,7 @@
     {
       "id": "body",
       "name": "身體（軀幹＋腿）",
-      "src": "parts/body.png",
+      "src": "./parts/body.png",
       "group": "body",
       "zIndex": 2,
       "z": 2,
@@ -127,12 +127,12 @@
         0.3705,
         0.4231
       ],
-      "bounds": [
-        226,
-        256,
-        782,
-        1069
-      ],
+      "bounds": {
+        "x": 226,
+        "y": 256,
+        "width": 556,
+        "height": 813
+      },
       "offset": [
         226,
         256
@@ -145,7 +145,7 @@
     {
       "id": "neck",
       "name": "脖子（含前方小黑角）",
-      "src": "parts/neck.png",
+      "src": "./parts/neck.png",
       "group": "body",
       "zIndex": 3,
       "z": 3,
@@ -161,12 +161,12 @@
         0.4933,
         0.5789
       ],
-      "bounds": [
-        358,
-        234,
-        508,
-        348
-      ],
+      "bounds": {
+        "x": 358,
+        "y": 234,
+        "width": 150,
+        "height": 114
+      },
       "offset": [
         358,
         234
@@ -179,7 +179,7 @@
     {
       "id": "arm_L",
       "name": "畫面左手臂",
-      "src": "parts/arm_L.png",
+      "src": "./parts/arm_L.png",
       "group": "arm",
       "zIndex": 4,
       "z": 4,
@@ -195,12 +195,12 @@
         0.8601,
         0.1092
       ],
-      "bounds": [
-        74,
-        290,
-        360,
-        748
-      ],
+      "bounds": {
+        "x": 74,
+        "y": 290,
+        "width": 286,
+        "height": 458
+      },
       "offset": [
         74,
         290
@@ -213,7 +213,7 @@
     {
       "id": "arm_R",
       "name": "畫面右手臂",
-      "src": "parts/arm_R.png",
+      "src": "./parts/arm_R.png",
       "group": "arm",
       "zIndex": 5,
       "z": 5,
@@ -229,12 +229,12 @@
         0.1373,
         0.1116
       ],
-      "bounds": [
-        506,
-        290,
-        790,
-        738
-      ],
+      "bounds": {
+        "x": 506,
+        "y": 290,
+        "width": 284,
+        "height": 448
+      },
       "offset": [
         506,
         290
@@ -247,7 +247,7 @@
     {
       "id": "face_base",
       "name": "臉",
-      "src": "parts/face_base.png",
+      "src": "./parts/face_base.png",
       "group": "head",
       "zIndex": 6,
       "z": 6,
@@ -263,12 +263,12 @@
         0.5033,
         0.544
       ],
-      "bounds": [
-        356,
-        147,
-        507,
-        272
-      ],
+      "bounds": {
+        "x": 356,
+        "y": 147,
+        "width": 151,
+        "height": 125
+      },
       "offset": [
         356,
         147
@@ -281,7 +281,7 @@
     {
       "id": "ear_L",
       "name": "畫面左耳",
-      "src": "parts/ear_L.png",
+      "src": "./parts/ear_L.png",
       "group": "head",
       "zIndex": 7,
       "z": 7,
@@ -297,12 +297,12 @@
         0.4638,
         0.614
       ],
-      "bounds": [
-        360,
-        80,
-        429,
-        194
-      ],
+      "bounds": {
+        "x": 360,
+        "y": 80,
+        "width": 69,
+        "height": 114
+      },
       "offset": [
         360,
         80
@@ -315,7 +315,7 @@
     {
       "id": "ear_R",
       "name": "畫面右耳",
-      "src": "parts/ear_R.png",
+      "src": "./parts/ear_R.png",
       "group": "head",
       "zIndex": 8,
       "z": 8,
@@ -331,12 +331,12 @@
         0.5217,
         0.614
       ],
-      "bounds": [
-        436,
-        80,
-        505,
-        194
-      ],
+      "bounds": {
+        "x": 436,
+        "y": 80,
+        "width": 69,
+        "height": 114
+      },
       "offset": [
         436,
         80
@@ -349,7 +349,7 @@
     {
       "id": "eye_L",
       "name": "畫面左眼",
-      "src": "parts/eye_L.png",
+      "src": "./parts/eye_L.png",
       "group": "face",
       "zIndex": 9,
       "z": 9,
@@ -365,12 +365,12 @@
         0.5652,
         0.4865
       ],
-      "bounds": [
-        378,
-        169,
-        424,
-        206
-      ],
+      "bounds": {
+        "x": 378,
+        "y": 169,
+        "width": 46,
+        "height": 37
+      },
       "offset": [
         378,
         169
@@ -383,7 +383,7 @@
     {
       "id": "eye_R",
       "name": "畫面右眼",
-      "src": "parts/eye_R.png",
+      "src": "./parts/eye_R.png",
       "group": "face",
       "zIndex": 10,
       "z": 10,
@@ -399,12 +399,12 @@
         0.413,
         0.4865
       ],
-      "bounds": [
-        440,
-        169,
-        486,
-        206
-      ],
+      "bounds": {
+        "x": 440,
+        "y": 169,
+        "width": 46,
+        "height": 37
+      },
       "offset": [
         440,
         169
@@ -417,7 +417,7 @@
     {
       "id": "mouth",
       "name": "鼻＋嘴",
-      "src": "parts/mouth.png",
+      "src": "./parts/mouth.png",
       "group": "face",
       "zIndex": 11,
       "z": 11,
@@ -433,12 +433,12 @@
         0.4886,
         0.5
       ],
-      "bounds": [
-        389,
-        195,
-        477,
-        261
-      ],
+      "bounds": {
+        "x": 389,
+        "y": 195,
+        "width": 88,
+        "height": 66
+      },
       "offset": [
         389,
         195
@@ -451,7 +451,7 @@
     {
       "id": "hair_bangs",
       "name": "鴨舌帽",
-      "src": "parts/hair_bangs.png",
+      "src": "./parts/hair_bangs.png",
       "group": "head",
       "zIndex": 12,
       "z": 12,
@@ -467,12 +467,12 @@
         0.4969,
         0.5
       ],
-      "bounds": [
-        352,
-        99,
-        513,
-        201
-      ],
+      "bounds": {
+        "x": 352,
+        "y": 99,
+        "width": 161,
+        "height": 102
+      },
       "offset": [
         352,
         99

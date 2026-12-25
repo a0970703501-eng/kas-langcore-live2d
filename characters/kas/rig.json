@@ -81,16 +81,16 @@
       "zIndex": 1,
       "z": 1,
       "pivot": [
-        558,
-        630
+        570,
+        645
       ],
       "pivotPx": [
-        558,
-        630
+        570,
+        645
       ],
       "pivotRel": [
-        0.45252525252525255,
-        0.17479674796747968
+        0.4767676767676768,
+        0.20528455284552846
       ],
       "bounds": {
         "x": 334,
@@ -104,16 +104,10 @@
       ],
       "width": 495,
       "height": 492,
-      "meshCols": 10,
-      "meshRows": 24,
+      "meshCols": 16,
+      "meshRows": 32,
       "role": "tail",
-      "physics": {
-        "rootFixed": true,
-        "stiffness": 0.35,
-        "damping": 0.82,
-        "tipDelay": 0.45,
-        "maxSwingDeg": 7
-      }
+      "followBody": 0.9
     },
     {
       "id": "body",
@@ -166,22 +160,22 @@
       ],
       "pivotRel": [
         0.4954954954954955,
-        0.5714285714285714
+        0.5757575757575758
       ],
       "bounds": {
         "x": 322,
-        "y": 188,
+        "y": 186,
         "w": 222,
-        "h": 196
+        "h": 198
       },
       "offset": [
         322,
-        188
+        186
       ],
       "width": 222,
-      "height": 196,
-      "meshCols": 12,
-      "meshRows": 16
+      "height": 198,
+      "meshCols": 16,
+      "meshRows": 36
     },
     {
       "id": "arm_L",
@@ -214,8 +208,9 @@
       ],
       "width": 345,
       "height": 474,
-      "meshCols": 12,
-      "meshRows": 16
+      "meshCols": 16,
+      "meshRows": 24,
+      "followBody": 0.65
     },
     {
       "id": "arm_R",
@@ -248,8 +243,9 @@
       ],
       "width": 343,
       "height": 474,
-      "meshCols": 12,
-      "meshRows": 16
+      "meshCols": 16,
+      "meshRows": 24,
+      "followBody": 0.65
     },
     {
       "id": "face_base",
@@ -453,7 +449,7 @@
       "width": 65,
       "height": 56,
       "meshCols": 8,
-      "meshRows": 4
+      "meshRows": 6
     },
     {
       "id": "eye_R_closed",
@@ -487,7 +483,7 @@
       "width": 65,
       "height": 56,
       "meshCols": 8,
-      "meshRows": 4
+      "meshRows": 6
     },
     {
       "id": "mouth_cavity",
@@ -520,8 +516,8 @@
       ],
       "width": 76,
       "height": 77,
-      "meshCols": 8,
-      "meshRows": 6
+      "meshCols": 10,
+      "meshRows": 10
     },
     {
       "id": "mouth_tongue",
@@ -554,8 +550,8 @@
       ],
       "width": 60,
       "height": 50,
-      "meshCols": 6,
-      "meshRows": 4,
+      "meshCols": 8,
+      "meshRows": 8,
       "clipBy": "mouth_cavity"
     },
     {
@@ -773,5 +769,10 @@
   "eyeRCenter": [
     459,
     187
-  ]
+  ],
+  "headRange": {
+    "x": 24,
+    "y": 18,
+    "z": 14
+  }
 }

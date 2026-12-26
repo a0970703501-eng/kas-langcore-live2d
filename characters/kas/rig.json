@@ -68,6 +68,784 @@
     "out": 0.38,
     "keepInFrame": true
   },
+  "physics": {
+    "chains": [
+      {
+        "id": "hair_front",
+        "nodes": [
+          {
+            "length": 0.8,
+            "reaction": 0.95,
+            "damping": 6.4,
+            "stiffness": 52,
+            "scale": 1
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamAngleZ",
+            "weight": 0.4896
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.1904
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.48960000000000004
+          },
+          {
+            "signal": "breeze1",
+            "weight": 0.75
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamAngleX",
+            "weight": -6.936
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -10.2
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -5.2224
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -6.375,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -11.9
+          }
+        ],
+        "springs": "user",
+        "stiffness": 1,
+        "damping": 1,
+        "intensity": "none",
+        "outputs": [
+          {
+            "param": "ParamHairFront",
+            "node": 0
+          }
+        ],
+        "tuning": "hair"
+      },
+      {
+        "id": "hair_side",
+        "nodes": [
+          {
+            "length": 0.95,
+            "reaction": 1,
+            "damping": 5.5,
+            "stiffness": 46,
+            "scale": 0.85
+          },
+          {
+            "length": 1.25,
+            "reaction": 1.15,
+            "damping": 4.4,
+            "stiffness": 36,
+            "scale": 1.15
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamAngleZ",
+            "weight": 0.72
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.28
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.72
+          },
+          {
+            "signal": "breeze1",
+            "weight": 1
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamAngleX",
+            "weight": -9.384
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -13.8
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -7.0656
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -8.625,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -16.099999999999998
+          }
+        ],
+        "springs": "user",
+        "stiffness": 1,
+        "damping": 1,
+        "intensity": "none",
+        "outputs": [
+          {
+            "param": "ParamHairSide1",
+            "node": 0
+          },
+          {
+            "param": "ParamHairSide2",
+            "node": 1
+          }
+        ],
+        "tuning": "hair"
+      },
+      {
+        "id": "hair_back",
+        "nodes": [
+          {
+            "length": 1.15,
+            "reaction": 0.92,
+            "damping": 5,
+            "stiffness": 38,
+            "scale": 0.85
+          },
+          {
+            "length": 1.45,
+            "reaction": 1.1,
+            "damping": 4,
+            "stiffness": 30,
+            "scale": 1.15
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamAngleZ",
+            "weight": 0.6624
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.2576
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.6624
+          },
+          {
+            "param": "ParamAngleX",
+            "weight": -0.25
+          },
+          {
+            "signal": "breeze2",
+            "weight": 1
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamAngleX",
+            "weight": -7.752
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -11.4
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -5.8368
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -7.125,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -13.299999999999999
+          }
+        ],
+        "springs": "user",
+        "stiffness": 1,
+        "damping": 1,
+        "intensity": "none",
+        "outputs": [
+          {
+            "param": "ParamHairBack1",
+            "node": 0
+          },
+          {
+            "param": "ParamHairBack2",
+            "node": 1
+          }
+        ],
+        "tuning": "hair"
+      },
+      {
+        "id": "ahoge",
+        "nodes": [
+          {
+            "length": 0.65,
+            "reaction": 1.45,
+            "damping": 3.6,
+            "stiffness": 68,
+            "scale": 1.15
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamAngleZ",
+            "weight": 0.612
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.238
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.612
+          },
+          {
+            "signal": "breeze1",
+            "weight": 1.6
+          },
+          {
+            "param": "ParamEyeLSmile",
+            "weight": 0.1
+          },
+          {
+            "param": "ParamEyeRSmile",
+            "weight": 0.1
+          },
+          {
+            "param": "ParamEyeStarry",
+            "weight": 0.28
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamAngleX",
+            "weight": -12.96
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -20.52
+          },
+          {
+            "param": "ParamAngleY",
+            "weight": 11.88
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -9,
+            "clamp": 8
+          },
+          {
+            "param": "ParamBodyPosY",
+            "weight": 6.5,
+            "clamp": 8
+          },
+          {
+            "param": "ParamBodyPosZ",
+            "weight": 3.2,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -16
+          },
+          {
+            "signal": "shakeY",
+            "weight": 14
+          }
+        ],
+        "springs": "user",
+        "stiffness": 1,
+        "damping": 1,
+        "intensity": "none",
+        "outputs": [
+          {
+            "param": "ParamAhoge",
+            "node": 0
+          }
+        ],
+        "tuning": "hair"
+      },
+      {
+        "id": "cat_ear",
+        "nodes": [
+          {
+            "length": 0.6,
+            "reaction": 1.25,
+            "damping": 5.4,
+            "stiffness": 88,
+            "scale": 1
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamBreath",
+            "weight": 0.14
+          },
+          {
+            "signal": "gravityY",
+            "weight": 0.16
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamAngleY",
+            "weight": -21.6
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": 8.4,
+            "abs": true
+          },
+          {
+            "param": "ParamBodyPosY",
+            "weight": 7.5,
+            "clamp": 8
+          },
+          {
+            "param": "ParamBodyPosZ",
+            "weight": 3.8,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeY",
+            "weight": 14
+          }
+        ],
+        "springs": "user",
+        "stiffness": 1,
+        "damping": 1,
+        "intensity": "ear",
+        "outputs": [
+          {
+            "param": "ParamCatEarBounce",
+            "node": 0
+          }
+        ]
+      },
+      {
+        "id": "eye_jelly_x",
+        "nodes": [
+          {
+            "length": 0.55,
+            "reaction": 1.35,
+            "damping": 4.2,
+            "stiffness": 95,
+            "scale": 1
+          }
+        ],
+        "angle": [],
+        "move": [
+          {
+            "param": "ParamEyeBallX",
+            "weight": -17.1
+          },
+          {
+            "param": "ParamAngleX",
+            "weight": -8.64
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -9.72
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -5,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -12
+          }
+        ],
+        "springs": "fixed",
+        "stiffness": 1,
+        "damping": 0.85,
+        "intensity": "jelly",
+        "outputs": [
+          {
+            "param": "ParamEyeJellyX",
+            "node": 0
+          }
+        ]
+      },
+      {
+        "id": "eye_jelly_y",
+        "nodes": [
+          {
+            "length": 0.55,
+            "reaction": 1.45,
+            "damping": 4,
+            "stiffness": 98,
+            "scale": 1
+          }
+        ],
+        "angle": [],
+        "move": [
+          {
+            "param": "ParamEyeBallY",
+            "weight": -17.1
+          },
+          {
+            "param": "ParamAngleY",
+            "weight": 9.72
+          },
+          {
+            "param": "ParamEyeLOpen",
+            "weight": 6.1875
+          },
+          {
+            "param": "ParamEyeROpen",
+            "weight": 6.1875
+          },
+          {
+            "param": "ParamBodyPosY",
+            "weight": 4.5,
+            "clamp": 8
+          },
+          {
+            "param": "ParamBodyPosZ",
+            "weight": 2.2,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeY",
+            "weight": 12
+          }
+        ],
+        "springs": "fixed",
+        "stiffness": 1,
+        "damping": 0.85,
+        "intensity": "jelly",
+        "outputs": [
+          {
+            "param": "ParamEyeJellyY",
+            "node": 0
+          }
+        ]
+      },
+      {
+        "id": "lash_wiggle",
+        "nodes": [
+          {
+            "length": 0.45,
+            "reaction": 1.5,
+            "damping": 5.8,
+            "stiffness": 120,
+            "scale": 1
+          }
+        ],
+        "angle": [],
+        "move": [
+          {
+            "param": "ParamEyeLOpen",
+            "weight": 7.2
+          },
+          {
+            "param": "ParamEyeROpen",
+            "weight": 7.2
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -8.64
+          }
+        ],
+        "springs": "fixed",
+        "stiffness": 1,
+        "damping": 1,
+        "intensity": "jelly",
+        "outputs": [
+          {
+            "param": "ParamLashWiggle",
+            "node": 0
+          }
+        ]
+      },
+      {
+        "id": "skirt",
+        "nodes": [
+          {
+            "length": 1.45,
+            "reaction": 0.95,
+            "damping": 4.3,
+            "stiffness": 32,
+            "scale": 1.05
+          },
+          {
+            "length": 1.85,
+            "reaction": 1.15,
+            "damping": 3.4,
+            "stiffness": 24,
+            "scale": 1.2
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.52
+          },
+          {
+            "param": "ParamBodyAngleX",
+            "weight": -0.25
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.68
+          },
+          {
+            "signal": "breeze2",
+            "weight": 0.65
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamBodyAngleX",
+            "weight": -11.34
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -11.88
+          },
+          {
+            "param": "ParamAngleX",
+            "weight": -4.32
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -9.5,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -16
+          }
+        ],
+        "springs": "user",
+        "stiffness": 0.9,
+        "damping": 1,
+        "intensity": "cloth",
+        "outputs": [
+          {
+            "param": "ParamSkirtSway",
+            "node": 0
+          },
+          {
+            "param": "ParamSkirtSway2",
+            "node": 1
+          }
+        ]
+      },
+      {
+        "id": "ribbon",
+        "nodes": [
+          {
+            "length": 1.1,
+            "reaction": 1.15,
+            "damping": 3.8,
+            "stiffness": 34,
+            "scale": 0.85
+          },
+          {
+            "length": 1.4,
+            "reaction": 1.35,
+            "damping": 3.1,
+            "stiffness": 26,
+            "scale": 1.2
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.598
+          },
+          {
+            "param": "ParamBodyAngleX",
+            "weight": -0.2875
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.782
+          },
+          {
+            "signal": "breeze1",
+            "weight": 1.25
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamBodyAngleX",
+            "weight": -14.9688
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -15.6816
+          },
+          {
+            "param": "ParamAngleX",
+            "weight": -5.7024
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -12.54,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -21.12
+          }
+        ],
+        "springs": "user",
+        "stiffness": 0.85,
+        "damping": 0.92,
+        "intensity": "cloth",
+        "outputs": [
+          {
+            "param": "ParamRibbonSway",
+            "node": 1
+          }
+        ]
+      },
+      {
+        "id": "tail",
+        "nodes": [
+          {
+            "length": 1.05,
+            "reaction": 0.8,
+            "damping": 4.2,
+            "stiffness": 34,
+            "scale": 0.7
+          },
+          {
+            "length": 1.35,
+            "reaction": 1,
+            "damping": 3.6,
+            "stiffness": 28,
+            "scale": 0.85
+          },
+          {
+            "length": 1.65,
+            "reaction": 1.15,
+            "damping": 3.1,
+            "stiffness": 22,
+            "scale": 0.95
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.48
+          },
+          {
+            "param": "ParamBodyAngleX",
+            "weight": -0.25
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.4
+          },
+          {
+            "signal": "aquatic",
+            "weight": 0.4
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamBodyAngleX",
+            "weight": -11.52
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -9.984
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -8.5,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -14
+          }
+        ],
+        "springs": "user",
+        "stiffness": 1.15,
+        "damping": 1.15,
+        "intensity": "cloth",
+        "outputs": [
+          {
+            "param": "ParamTailSway",
+            "node": 2,
+            "clamp": 0.55
+          }
+        ],
+        "mix": 0.45
+      },
+      {
+        "id": "head_pendant",
+        "nodes": [
+          {
+            "length": 0.85,
+            "reaction": 1,
+            "damping": 4.6,
+            "stiffness": 52,
+            "scale": 0.9
+          }
+        ],
+        "angle": [
+          {
+            "signal": "gravityX",
+            "weight": 0.72
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamAngleX",
+            "weight": -9.384
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -13.8
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -7.0656
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -8.625,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -16.099999999999998
+          }
+        ],
+        "springs": "user",
+        "stiffness": 1,
+        "damping": 1,
+        "intensity": "none",
+        "outputs": [
+          {
+            "param": "ParamHeadPendant",
+            "node": 0
+          }
+        ],
+        "tuning": "hair"
+      }
+    ]
+  },
   "parts": [
     {
       "id": "whale_tail",
@@ -77,31 +855,31 @@
       "zIndex": 0,
       "z": 0,
       "pivot": [
-        535,
-        665
+        545,
+        678
       ],
       "pivotPx": [
-        535,
-        665
+        545,
+        678
       ],
       "pivotRel": [
-        0.18507462686567164,
-        0.14831460674157304
+        0.34814814814814815,
+        0.14285714285714285
       ],
       "bounds": {
-        "x": 473,
+        "x": 404,
         "y": 599,
-        "w": 335,
-        "h": 445
+        "w": 405,
+        "h": 553
       },
       "offset": [
-        473,
+        404,
         599
       ],
-      "width": 335,
-      "height": 445,
-      "meshCols": 20,
-      "meshRows": 28,
+      "width": 405,
+      "height": 553,
+      "meshCols": 24,
+      "meshRows": 36,
       "role": "whale_tail"
     },
     {

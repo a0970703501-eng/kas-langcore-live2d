@@ -63,41 +63,46 @@
     "pxScale": 0.8,
     "fallbackJawGain": 0.55
   },
+  "armSwing": {
+    "in": 0.32,
+    "out": 0.38,
+    "keepInFrame": true
+  },
   "parts": [
     {
       "id": "whale_tail",
       "name": "龍尾",
       "src": "./parts/dragon_tail.png",
-      "group": "accessory",
+      "group": "body",
       "zIndex": 0,
       "z": 0,
       "pivot": [
-        522,
-        652
+        535,
+        665
       ],
       "pivotPx": [
-        522,
-        652
+        535,
+        665
       ],
       "pivotRel": [
-        0.16991643454038996,
-        0.13859275053304904
+        0.18507462686567164,
+        0.14831460674157304
       ],
       "bounds": {
-        "x": 461,
-        "y": 587,
-        "w": 359,
-        "h": 469
+        "x": 473,
+        "y": 599,
+        "w": 335,
+        "h": 445
       },
       "offset": [
-        461,
-        587
+        473,
+        599
       ],
-      "width": 359,
-      "height": 469,
+      "width": 335,
+      "height": 445,
       "meshCols": 20,
       "meshRows": 28,
-      "role": "tail"
+      "role": "whale_tail"
     },
     {
       "id": "back_hair",
@@ -811,10 +816,5 @@
       "meshRows": 10,
       "role": "hair_bangs"
     }
-  ],
-  "armSwing": {
-    "in": 0.32,
-    "out": 0.38,
-    "keepInFrame": true
-  }
+  ]
 }

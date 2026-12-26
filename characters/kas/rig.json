@@ -65,7 +65,7 @@
   },
   "parts": [
     {
-      "id": "dragon_tail",
+      "id": "whale_tail",
       "name": "龍尾",
       "src": "./parts/dragon_tail.png",
       "group": "accessory",
@@ -811,5 +811,10 @@
       "meshRows": 10,
       "role": "hair_bangs"
     }
-  ]
+  ],
+  "armSwing": {
+    "in": 0.32,
+    "out": 0.38,
+    "keepInFrame": true
+  }
 }

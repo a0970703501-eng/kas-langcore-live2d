@@ -722,24 +722,24 @@
         "nodes": [
           {
             "length": 1.05,
-            "reaction": 0.8,
-            "damping": 4.2,
-            "stiffness": 34,
-            "scale": 0.7
+            "reaction": 0.95,
+            "damping": 3.8,
+            "stiffness": 30,
+            "scale": 0.95
           },
           {
             "length": 1.35,
-            "reaction": 1,
-            "damping": 3.6,
-            "stiffness": 28,
-            "scale": 0.85
+            "reaction": 1.1,
+            "damping": 3.2,
+            "stiffness": 24,
+            "scale": 1.1
           },
           {
             "length": 1.65,
-            "reaction": 1.15,
-            "damping": 3.1,
-            "stiffness": 22,
-            "scale": 0.95
+            "reaction": 1.25,
+            "damping": 2.8,
+            "stiffness": 18,
+            "scale": 1.25
           }
         ],
         "angle": [
@@ -753,11 +753,11 @@
           },
           {
             "signal": "gravityX",
-            "weight": 0.4
+            "weight": 0.55
           },
           {
             "signal": "aquatic",
-            "weight": 0.4
+            "weight": 1.0
           }
         ],
         "move": [
@@ -780,17 +780,17 @@
           }
         ],
         "springs": "user",
-        "stiffness": 1.15,
-        "damping": 1.15,
+        "stiffness": 1.0,
+        "damping": 1.0,
         "intensity": "cloth",
         "outputs": [
           {
             "param": "ParamTailSway",
             "node": 2,
-            "clamp": 0.55
+            "clamp": 1.0
           }
         ],
-        "mix": 0.45
+        "mix": 0.85
       },
       {
         "id": "head_pendant",
@@ -863,21 +863,21 @@
         655
       ],
       "pivotRel": [
-        0.3358024691358025,
-        0.08133086876155268
+        0.5,
+        0.11255411255411256
       ],
       "bounds": {
-        "x": 296,
-        "y": 611,
-        "w": 405,
-        "h": 541
+        "x": 222,
+        "y": 603,
+        "w": 420,
+        "h": 462
       },
       "offset": [
-        296,
-        611
+        222,
+        603
       ],
-      "width": 405,
-      "height": 541,
+      "width": 420,
+      "height": 462,
       "meshCols": 24,
       "meshRows": 36,
       "role": "whale_tail"

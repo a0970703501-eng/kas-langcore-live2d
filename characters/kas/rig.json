@@ -64,8 +64,8 @@
     "fallbackJawGain": 0.55
   },
   "armSwing": {
-    "in": 0.32,
-    "out": 0.38,
+    "in": 0.28,
+    "out": 0.32,
     "keepInFrame": true
   },
   "physics": {
